@@ -24,11 +24,3 @@ A proposta consiste em transformar textos em representações vetoriais e avalia
 - Redes Neurais
 - Processamento de Linguagem Natural
 
-## Estrutura do projeto
-
-```text
-notebooks/
-└── analise-embeddings-textuais.ipynb
-
-docs/
-└── relatorio-tecnico.pdf
